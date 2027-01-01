@@ -64,7 +64,7 @@ def verify_environment() -> bool:
     for attempt in range(1, _MAX_ATTEMPTS + 1):
         try:
             response = client.models.generate_content(
-                model="gemini-3.5-flash",
+                model="gemini-2.5-flash",
                 contents="Say 'System ready' if you can read this.",
             )
             break

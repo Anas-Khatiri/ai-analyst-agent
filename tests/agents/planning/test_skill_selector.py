@@ -103,7 +103,7 @@ def test_filter_runnable_separates_runnable_from_missing_inputs() -> None:
 
 @pytest.mark.skipif(not _has_real_api_key(), reason="requires a real GEMINI_API_KEY")
 async def test_select_live_returns_subset_of_real_catalog() -> None:
-    selector = SkillSelector(_registry(), model="gemini-3.5-flash")
+    selector = SkillSelector(_registry(), model="gemini-2.5-flash")
     skill_parameters: dict[str, dict[str, object]] = {
         "data_drift_analysis": {
             "reference_dataset_id": "fraud_detection_xgboost",
