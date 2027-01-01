@@ -80,7 +80,7 @@ from infra.skill_registry import SkillRegistry
 _LOGGER = logging.getLogger(__name__)
 _REPO_ROOT = Path(__file__).resolve().parents[2]
 
-DEFAULT_MODEL = "gemini-3.5-flash"
+DEFAULT_MODEL = "gemini-2.5-flash"
 MAX_TOOL_CALLS = 6
 APP_NAME = "ml_analyst_react"
 USER_ID = "ml_analyst_agent"
